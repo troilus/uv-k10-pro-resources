@@ -74,6 +74,15 @@
     }
   }
 
+  /* 外链可以是字符串，也可以是 { zh, en }（中英文站不同时） */
+  function urlFor(item) {
+    var u = item.url;
+    if (u && typeof u === "object") {
+      return u[state.lang] || u.zh || u.en || "";
+    }
+    return u || "";
+  }
+
   function catLabel(cat) {
     return state.lang === "en" ? cat.en : cat.zh;
   }
@@ -87,7 +96,7 @@
     var hay = [
       item.title.zh, item.title.en,
       item.desc.zh, item.desc.en,
-      item.url,
+      urlFor(item),
       item.models.join(" ")
     ].join(" ").toLowerCase();
 
@@ -100,7 +109,7 @@
 
   function buildCard(item) {
     var a = el("a", "card");
-    a.href = item.url;
+    a.href = urlFor(item);
     a.target = "_blank";
     a.rel = "noopener noreferrer";
     a.setAttribute("aria-label", item.title[state.lang] || item.title.zh);
@@ -133,7 +142,7 @@
     a.appendChild(el("p", "card-desc", item.desc[state.lang] || item.desc.zh));
 
     var meta = el("div", "card-meta");
-    meta.appendChild(el("span", "host", hostOf(item.url)));
+    meta.appendChild(el("span", "host", hostOf(urlFor(item))));
     meta.appendChild(el("span", "open", t("open") + " →"));
     a.appendChild(meta);
 

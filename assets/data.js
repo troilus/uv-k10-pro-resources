@@ -5,7 +5,7 @@
  *
  *   id      唯一字符串，随便起，只要不重复
  *   cat     分类 id，见下方 categories
- *   url     外链
+ *   url     外链；中英文不同站点时写 { zh, en }，否则直接写字符串
  *   title   { zh, en }
  *   author  作者 / 维护者，显示在标题后面
  *   updated 最后更新日期 YYYY-MM-DD，显示在卡片顶部
@@ -30,7 +30,10 @@ window.K10_DATA = {
     {
       id: "qsfj-product",
       cat: "official",
-      url: "https://qsfj.com/products/11145",
+      url: {
+        zh: "https://qsfj.com/products/11145",
+        en: "https://en.qsfj.com/products/11145"
+      },
       title: { zh: "泉盛官网 UV-K10 产品页", en: "Quansheng UV-K10 product page" },
       author: "Quansheng",
       updated: "2026-11-25",
@@ -44,7 +47,10 @@ window.K10_DATA = {
     {
       id: "qsfj-downloads",
       cat: "official",
-      url: "https://qsfj.com/support/downloads/11145",
+      url: {
+        zh: "https://qsfj.com/support/downloads/11145",
+        en: "https://en.qsfj.com/support/downloads/11145"
+      },
       title: { zh: "泉盛官方下载中心", en: "Quansheng download center" },
       author: "Quansheng",
       updated: "2026-11-25",
