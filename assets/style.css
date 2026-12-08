@@ -371,6 +371,10 @@ h1 {
 
 .site-footer .fine { opacity: .85; }
 
+.site-footer .hits { margin: 12px 0 0; }
+
+.site-footer .hits img { display: block; height: 20px; width: auto; }
+
 .site-footer a { color: var(--accent); text-decoration: none; }
 
 .site-footer a:hover { text-decoration: underline; }
