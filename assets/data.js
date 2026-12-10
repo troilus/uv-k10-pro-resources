@@ -106,6 +106,20 @@ window.K10_DATA = {
       status: "experimental"
     },
     {
+      id: "n7six-apex",
+      cat: "firmware",
+      url: "https://github.com/N7SIX/UV-K10-Pro_Series_ApeX-Edition_v7.6.0",
+      title: { zh: "N7SIX ApeXLabs 固件", en: "N7SIX ApeXLabs firmware" },
+      author: "N7SIX",
+      updated: "2026-12-09",
+      desc: {
+        zh: "F4HWN v7.0 的另一个 K10 Pro 移植，保持上游「主固件加外置 flash 应用」的结构，带 46 个 overlay、5 个多启动槽、APRS、GNSS 与 Si4732 短波。仅提供源码，尚未上机实测。",
+        en: "Another F4HWN v7.0 port for the K10 Pro, keeping upstream's main-firmware-plus-external-flash-apps design with 46 overlay slots, five multiboot slots, APRS, GNSS and Si4732 shortwave. Source only; not yet tested on a radio."
+      },
+      models: ["K10 Pro"],
+      status: "experimental"
+    },
+    {
       id: "gb18030-patch",
       cat: "firmware",
       url: "https://github.com/silenty4ng/uv-k10pro-gb18030-firmware",
