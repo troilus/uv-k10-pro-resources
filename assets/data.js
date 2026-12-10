@@ -183,7 +183,7 @@ window.K10_DATA = {
       url: "https://github.com/silenty4ng/uvweb",
       title: { zh: "UV-K10 Pro Web CPS", en: "UV-K10 Pro Web CPS" },
       author: "silenty4ng",
-      updated: "2026-12-07",
+      updated: "2026-12-10",
       desc: {
         zh: "Vue 3 + TDesign 的网页写频工具，蓝牙与串口双模式，另带中继查询、APRS 消息、浏览器定位同步和分享码。",
         en: "Vue 3 + TDesign web CPS with Bluetooth and serial modes, plus repeater lookup, APRS messaging, browser location sync and share codes."
@@ -204,6 +204,34 @@ window.K10_DATA = {
       },
       models: ["K10 Pro"],
       status: "experimental"
+    },
+    {
+      id: "n7six-web",
+      cat: "tools",
+      url: "https://github.com/N7SIX/UV-K10-Pro-Web",
+      title: { zh: "K10 Studio 网页工作台（副本）", en: "K10 Studio web workbench (copy)" },
+      author: "N7SIX",
+      updated: "2026-12-08",
+      desc: {
+        zh: "guanzi008 网页写频工作台的完整副本，代码与 CHANGELOG 0.2.0 一致，只是换了仓库上传；上游更新请以 guanzi008/uv-k10pro-web 为准。",
+        en: "A complete copy of guanzi008's browser workbench, with the same code and CHANGELOG 0.2.0, re-uploaded under another account. Follow guanzi008/uv-k10pro-web for upstream updates."
+      },
+      models: ["K10 Pro"],
+      status: "experimental"
+    },
+    {
+      id: "n7six-flasher",
+      cat: "tools",
+      url: "https://github.com/N7SIX/UV-K10-Pro-Flasher",
+      title: { zh: "N7SIX 网页刷机工具", en: "N7SIX web flasher" },
+      author: "N7SIX",
+      updated: "2026-12-08",
+      desc: {
+        zh: "仓库已建但还没有任何文件，作者计划中的刷机工具，内容待补。",
+        en: "The repo exists but is still empty; a planned flasher with no files yet."
+      },
+      models: ["K10 Pro"],
+      status: "wip"
     },
 
     /* ---------------- 中文字库 ---------------- */
