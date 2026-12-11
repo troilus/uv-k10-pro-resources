@@ -78,6 +78,20 @@ window.K10_DATA = {
       status: "stable"
     },
     {
+      id: "tonto",
+      cat: "firmware",
+      url: "https://github.com/iittu/TonTo-uvk10pro",
+      title: { zh: "通透 TonTo 固件", en: "TonTo firmware" },
+      author: "iittu",
+      updated: "2026-12-11",
+      desc: {
+        zh: "基于 F4HWN Fusion v7.0 与 f0c 板级移植的双语固件，带 Si4732 短波、内置 APRS、GPS 状态页和 RGB 背光；配套网页工作台可选 App 并一键刷写。v1.0.1 已发布，基础收发经实机验证。",
+        en: "Bilingual firmware built on F4HWN Fusion v7.0 and f0c's K10 board port, with Si4732 shortwave, built-in APRS, GPS pages and RGB backlight. A companion web workbench picks apps and installs everything. v1.0.1 is out; basic RX/TX is hardware-verified."
+      },
+      models: ["K10 Pro"],
+      status: "experimental"
+    },
+    {
       id: "guanzi008-firmware",
       cat: "firmware",
       url: "https://github.com/guanzi008/uv-k10pro-firmware",
